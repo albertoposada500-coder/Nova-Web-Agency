@@ -4,13 +4,15 @@ import { motion } from 'framer-motion';
 import {
   Mail,
   Github,
+  Instagram,
   MapPin,
   CheckCircle2,
   AlertCircle,
   type LucideIcon,
 } from 'lucide-react';
-import { WHATSAPP_URL, WHATSAPP_NUMBER, EMAIL, GITHUB_URL, LOCATION } from '@/lib/data';
+import { WHATSAPP_URL, WHATSAPP_NUMBER, EMAIL, GITHUB_URL, LOCATION, INSTAGRAM_URL, INSTAGRAM_USER, TIKTOK_URL, TIKTOK_USER } from '@/lib/data';
 import WhatsAppIcon from '@/components/WhatsAppIcon';
+import TikTokIcon from '@/components/TikTokIcon';
 
 const projectTypes = [
   'Desarrollo Web & E-Commerce',
@@ -43,6 +45,22 @@ const contactChannels: {
     href: `mailto:${EMAIL}`,
     color: 'text-primary-600',
     bg: 'bg-primary-50 border-primary-100',
+  },
+  {
+    icon: Instagram,
+    label: 'Instagram',
+    value: INSTAGRAM_USER,
+    href: INSTAGRAM_URL,
+    color: 'text-[#ff7a45]',
+    bg: 'bg-secondary-50 border-secondary-100',
+  },
+  {
+    icon: TikTokIcon,
+    label: 'TikTok',
+    value: TIKTOK_USER,
+    href: TIKTOK_URL,
+    color: 'text-white',
+    bg: 'bg-neutral-100 border-neutral-200',
   },
   {
     icon: Github,

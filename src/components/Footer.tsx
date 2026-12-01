@@ -1,6 +1,7 @@
-import { Mail, Github, MapPin } from 'lucide-react';
+import { Mail, Github, MapPin, Instagram } from 'lucide-react';
 import WhatsAppIcon from '@/components/WhatsAppIcon';
-import { WHATSAPP_URL, EMAIL, GITHUB_URL, LOCATION, navLinks } from '@/lib/data';
+import TikTokIcon from '@/components/TikTokIcon';
+import { WHATSAPP_URL, EMAIL, GITHUB_URL, LOCATION, INSTAGRAM_URL, TIKTOK_URL, navLinks } from '@/lib/data';
 import Brand from '@/components/Brand';
 
 export default function Footer() {
@@ -22,6 +23,31 @@ export default function Footer() {
             <p className="text-xs text-neutral-500 leading-relaxed max-w-xs">
               Estudio de desarrollo web. Diseñamos y construimos tiendas online, sitios corporativos y sistemas a medida.
             </p>
+
+            {/* Redes sociales */}
+            <h4 className="text-xs font-semibold text-neutral-700 uppercase tracking-widest mt-7 mb-3">
+              Síguenos
+            </h4>
+            <div className="flex flex-wrap gap-3">
+              <a
+                href={INSTAGRAM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2.5 min-h-[44px] rounded-xl border border-white/15 bg-white/[0.05] px-4 text-sm font-semibold text-white transition-colors duration-200 hover:border-[#DB5227] hover:bg-[#DB5227]/15"
+              >
+                <Instagram className="w-[18px] h-[18px] text-[#ff7a45]" />
+                Instagram
+              </a>
+              <a
+                href={TIKTOK_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2.5 min-h-[44px] rounded-xl border border-white/15 bg-white/[0.05] px-4 text-sm font-semibold text-white transition-colors duration-200 hover:border-[#DB5227] hover:bg-[#DB5227]/15"
+              >
+                <TikTokIcon size={18} />
+                TikTok
+              </a>
+            </div>
           </div>
 
           {/* Quick Links */}

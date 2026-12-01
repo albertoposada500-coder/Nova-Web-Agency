@@ -27,8 +27,7 @@ export default function Showcase({ items }: { items: Project[] }) {
   const root = useRef<HTMLDivElement>(null);
   const tabs = useRef<HTMLDivElement>(null);
   const visible = useInView(root, { margin: '-20% 0px -20% 0px' });
-  const reduced = typeof window !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const running = visible && !paused && !hover && !reduced;
+  const running = visible && !paused && !hover;
   const p = items[i];
   const [sector, city] = splitSub(p.subtitle);
 

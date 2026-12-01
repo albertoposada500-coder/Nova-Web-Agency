@@ -10,6 +10,11 @@ import { createRoot } from 'react-dom/client';
 import App from './App.tsx';
 import './index.css';
 
+// La web siempre abre arriba: el navegador no debe recordar en qué punto estaba la página al recargar.
+// Si la dirección trae un ancla (por ejemplo /#proyectos desde la página de enlaces), se respeta.
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+if (!location.hash) window.scrollTo(0, 0);
+
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <App />

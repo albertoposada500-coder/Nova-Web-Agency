@@ -4,6 +4,10 @@ export const EMAIL = 'novaweb.codeagency@gmail.com';
 export const GITHUB_URL = 'https://github.com/albertoposada500-coder';
 export const GITHUB_USERNAME = 'albertoposada500-coder';
 export const LOCATION = 'Cartagena, Colombia';
+export const INSTAGRAM_URL = 'https://www.instagram.com/novaweb.estudioapp/';
+export const INSTAGRAM_USER = '@novaweb.estudioapp';
+export const TIKTOK_URL = 'https://www.tiktok.com/@novaweb_agency';
+export const TIKTOK_USER = '@novaweb_agency';
 
 export const navLinks = [
   { label: 'Inicio', href: '#inicio' },
@@ -166,6 +170,8 @@ export const projects: Project[] = [...realCases, ...demos];
 
 export type Service = {
   icon: string;
+  /** Frase corta que se muestra en la tarjeta. */
+  lead: string;
   title: string;
   description: string;
   features: string[];
@@ -174,6 +180,7 @@ export type Service = {
 export const services: Service[] = [
   {
     icon: 'ShoppingBag',
+    lead: 'Tiendas online y sitios corporativos que cargan rápido y convierten visitas en clientes.',
     title: 'Desarrollo Web & E-Commerce a Medida',
     description:
        'Creamos experiencias digitales de alto nivel que combinan una identidad visual memorable, navegación intuitiva y una arquitectura preparada para crecer. Cada tienda y sitio corporativo se construye para cargar rápido, comunicar valor y convertir visitas en oportunidades reales de negocio.',
@@ -181,6 +188,7 @@ export const services: Service[] = [
   },
   {
     icon: 'LayoutDashboard',
+    lead: 'Inventario, ventas y métricas de tu negocio en un panel claro y rápido.',
     title: 'Sistemas Administrativos & Dashboards',
     description:
        'Diseñamos centros de control inteligentes para que tu equipo entienda lo que ocurre y tome decisiones con precisión. Centralizamos inventario, ventas, operaciones y métricas clave en interfaces claras, rápidas y adaptadas a los procesos de tu empresa.',
@@ -188,10 +196,35 @@ export const services: Service[] = [
   },
   {
     icon: 'Workflow',
+    lead: 'Conectamos WhatsApp, IA y pasarelas de pago para que el trabajo repetitivo se haga solo.',
     title: 'Integración de APIs & Automatizaciones',
     description:
        'Conectamos las herramientas que ya utilizas para eliminar tareas repetitivas y crear flujos que trabajan sin fricción. Integramos WhatsApp, inteligencia artificial, servicios externos y pasarelas de pago con seguridad, trazabilidad y una experiencia consistente.',
     features: ['WhatsApp API', 'Gemini AI Integration', 'Pasarelas de pago'],
+  },
+  {
+    icon: 'Bot',
+    lead: 'Asistentes que atienden por WhatsApp, Instagram, TikTok o tu web las 24 horas, con la voz de tu marca.',
+    title: 'Agentes de IA para Redes Sociales',
+    description:
+       'Creamos asistentes de inteligencia artificial que atienden a tus clientes por WhatsApp, Instagram, TikTok o en tu web las 24 horas. Responden preguntas frecuentes, muestran productos y toman pedidos con la voz de tu marca, y te pasan la conversación cuando hace falta una persona.',
+    features: ['WhatsApp, Instagram y TikTok', 'Atención 24 horas', 'Con la voz de tu marca'],
+  },
+  {
+    icon: 'Search',
+    lead: 'Que te encuentren en Google y que ChatGPT o Gemini puedan leerte y recomendarte.',
+    title: 'Posicionamiento SEO, AEO & GEO',
+    description:
+       'Preparamos tu web para que te encuentren en Google, para que tu negocio sea la respuesta directa a lo que la gente pregunta y para que asistentes como ChatGPT o Gemini puedan leerte y recomendarte. Cada página queda con su título, su descripción y los datos de tu negocio bien estructurados.',
+    features: ['SEO técnico', 'Respuestas directas (AEO)', 'Visibilidad en IA (GEO)'],
+  },
+  {
+    icon: 'Palette',
+    lead: 'Logo, colores y tipografía para que tu marca se reconozca a primera vista.',
+    title: 'Branding & Identidad Visual',
+    description:
+       'Construimos la cara de tu marca para que se reconozca a primera vista: logo, paleta de colores y tipografías que se aplican igual en tu web, en tus redes y en cada pieza que publiques, con una guía clara para usarlas siempre de la misma forma.',
+    features: ['Logo y variantes', 'Paleta y tipografía', 'Guía de uso de marca'],
   },
 ];
 
