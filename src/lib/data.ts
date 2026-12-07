@@ -41,6 +41,19 @@ export const domainOf = (url: string) => url.replace(/^https?:\/\//, '').replace
 /** Negocios reales que ya usan su web. */
 export const realCases: Project[] = [
   {
+    id: 'cartagena-magic-tours',
+    title: 'Cartagena Magic Tours',
+    subtitle: 'Agencia de turismo · Cartagena',
+    description:
+      'Web para una agencia de turismo con traslados desde el aeropuerto, transporte VIP, tours por la ciudad y pasadías en las Islas del Rosario, en 6 idiomas y con reservas directas por WhatsApp.',
+    keyPoints: ['Web en 6 idiomas', 'Reservas por WhatsApp', 'Tours, islas y transporte VIP'],
+    techStack: ['React', 'TypeScript', 'Vite', 'Vercel'],
+    demoUrl: 'https://cartagena-magic-tours.vercel.app',
+    imageUrl: '/assets/images/projects/magictours.jpg',
+    mobileImageUrl: '/assets/images/projects/magictours-m.jpg',
+    summary: 'Traslados, transporte VIP, tours y pasadías en las Islas del Rosario, en 6 idiomas y con reservas directas por WhatsApp.',
+  },
+  {
     id: 'almavitta',
     title: 'Almavitta',
     subtitle: 'Repostería y heladería saludable · Manga, Cartagena',
